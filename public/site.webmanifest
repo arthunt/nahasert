@@ -1,0 +1,10 @@
+{
+  "name": "Nahasert",
+  "short_name": "Nahasert",
+  "description": "Taavi Pallase auto sadulsepatööd Tallinnas.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f1e8",
+  "theme_color": "#274d3d",
+  "lang": "et"
+}

@@ -1,6 +1,13 @@
 # Nahasert
 
-Nahaserti veebilehe lähtekood.
+Taavi Pallase auto sadulsepatöökoja staatiline, mobiilne ja
+otsingumootorisõbralik veebileht.
+
+- Avalik domeen: <https://www.nahasert.ee>
+- Tehnoloogia: semantiline HTML, TypeScript, CSS ja Vite
+- Tootmisbranch: `main`
+- Buildikäsk: `npm run build`
+- Väljundkaust: `dist`
 
 ## Kohalik arendus
 
@@ -9,23 +16,31 @@ npm install
 npm run dev
 ```
 
-Tootmisbuildi kontroll:
+Täielik buildi ja sisufaktide kontroll:
 
 ```bash
-npm run build
+npm run verify
 ```
+
+Kontroll kinnitab muu hulgas, et buildis on õige telefon, e-post,
+käibemaksuga tunnihind, juriidilised andmed, canonical ja `AutoRepair`
+struktureeritud andmed.
+
+## Sisu põhimõtted
+
+- Taavi räägib veebis esimeses isikus.
+- Stock- ega AI-fotosid ei kasutata päris töö tõendina.
+- Tööfotod avaldatakse ainult kliendi nõusolekul.
+- Teenuselehed lisatakse alles siis, kui vastava teenuse kohta on piisavalt
+  päris sisu ja vähemalt üks korralik juhtum.
+- Turvapadjasüsteemi diagnostikat ega veakoodide lugemist Nahasert ei paku.
 
 ## Avaldamine
 
-Repo on ette valmistatud Verceli Git-integratsiooniks:
+Repo on ühendatud Verceli projektiga. Tootmine peab alati tulema
+`origin/main`-ist; harud ja pull request'id on eelvaateks.
 
-- pärast GitHub Appi repoõiguse aktiveerimist käivitab iga push `main`-harusse
-  tootmisbuildi ja avaldamise;
-- teiste harude ning pull request'ide push'id loovad seejärel eelvaate;
-- buildikäsk on `npm run build` ja väljundkaust `dist`.
-
-Praegune tootmisaadress on <https://nahasert.vercel.app>.
-
-Verceli tasuta Hobby-plaan on lubatud ainult isiklikuks ja mitteäriliseks
-kasutuseks. Ärilise veebilehe korral tuleb kasutada sobivat tasulist plaani või
-teist majutusteenust.
+Verceli tasuta Hobby-plaani tingimused lubavad ainult isiklikku ja
+mitteärilist kasutust. Praegune Verceli lahendus on ajutine valideerimisetapp;
+enne ärilise veebilehe püsivat kasutust tuleb valida nõuetele vastav plaan või
+viia staatiline build teisele majutusplatvormile.

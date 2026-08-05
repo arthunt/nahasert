@@ -3,15 +3,665 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f5f1e8" />
+    <meta name="color-scheme" content="light" />
     <meta
       name="description"
-      content="Nahasert — uus veebileht on valmimas."
+      content="Taavi Pallas teeb Tallinnas autoistmete, roolide ja autolagede sadulsepatöid ning taastab vanaautode interjööre. Helista +372 507 4321."
     />
-    <title>Nahasert</title>
+    <meta name="author" content="Nahasert OÜ" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+
+    <link rel="canonical" href="https://www.nahasert.ee/" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <meta property="og:locale" content="et_EE" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Nahasert" />
+    <meta
+      property="og:title"
+      content="Auto sadulsepp Tallinnas – Taavi Pallas | Nahasert"
+    />
+    <meta
+      property="og:description"
+      content="Autoistmed, roolid, autolaed ja vanaautode interjöörid. 34-aastase kogemusega meister Tallinnas."
+    />
+    <meta property="og:url" content="https://www.nahasert.ee/" />
+    <meta name="twitter:card" content="summary" />
+
+    <title>Auto sadulsepp Tallinnas – Taavi Pallas | Nahasert</title>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "AutoRepair",
+        "@id": "https://www.nahasert.ee/#business",
+        "name": "Nahasert",
+        "legalName": "Nahasert OÜ",
+        "url": "https://www.nahasert.ee/",
+        "telephone": "+3725074321",
+        "email": "taavi@nahasert.ee",
+        "vatID": "EE102999624",
+        "identifier": {
+          "@type": "PropertyValue",
+          "propertyID": "Registrikood",
+          "value": "17536845"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Laki 7b",
+          "addressLocality": "Tallinn",
+          "addressCountry": "EE"
+        },
+        "areaServed": {
+          "@type": "City",
+          "name": "Tallinn"
+        },
+        "description": "Auto sadulsepatööd Tallinnas: autoistmete remont, roolide katmine, autolagede taastamine, vanaautode interjöörid, mootorratta sadulad ja paadipolstrid.",
+        "priceRange": "55,80 €/h koos käibemaksuga, lisaks materjalid",
+        "currenciesAccepted": "EUR",
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Nahaserti teenused",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Autoistmete remont ja taastamine"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Roolide katmine nahaga"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Autolagede katmine ja taastamine"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Vana- ja hobiautode interjööride renoveerimine"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Mootorratta sadulate ümberehitus"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Paadipadjad ja paadipolstrid"
+              }
+            }
+          ]
+        }
+      }
+    </script>
   </head>
   <body>
-    <main id="app"></main>
+    <a class="skip-link" href="#sisu">Liigu põhisisu juurde</a>
+
+    <header class="site-header" data-header>
+      <div class="shell header-inner">
+        <a class="brand" href="/" aria-label="Nahasert – avaleht">
+          <span class="brand-mark" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+          <span class="brand-copy">
+            <strong>Nahasert</strong>
+            <small>Taavi Pallas · Tallinn</small>
+          </span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          data-nav-toggle
+        >
+          <span class="nav-toggle-label">Menüü</span>
+          <span class="nav-toggle-icon" aria-hidden="true"></span>
+        </button>
+
+        <nav class="site-nav" id="site-nav" aria-label="Põhinavigatsioon" data-nav>
+          <a href="#teenused">Teenused</a>
+          <a href="#tooprotsess">Kuidas töö käib</a>
+          <a href="#taavi">Meistrist</a>
+          <a href="#hinnad">Hind</a>
+          <a href="#kontakt">Kontakt</a>
+        </nav>
+
+        <a class="header-call" href="tel:+3725074321">
+          <span aria-hidden="true">↗</span>
+          Helista Taavile
+        </a>
+      </div>
+    </header>
+
+    <main id="sisu">
+      <section class="hero" aria-labelledby="hero-title" data-hero>
+        <div class="shell hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Auto sadulsepp Tallinnas</p>
+            <h1 id="hero-title">
+              Auto sadulsepatööd,
+              <span>mida on hea üle anda.</span>
+            </h1>
+            <p class="hero-intro">
+              Olen Taavi Pallas. Olen auto sadulsepana töötanud 34 aastat.
+              Parandan ja taastan autoistmeid, autolagesid, roole ning vana- ja
+              hobiautode interjööre.
+            </p>
+            <p class="hero-support">
+              Kiireima vastuse saab helistades. Põhjalikuma töö puhul saada
+              kirjeldus ja pildid – helistan tagasi, et saada päriselt aru,
+              mida Sul vaja on.
+            </p>
+
+            <div class="hero-actions">
+              <a class="button button-primary" href="tel:+3725074321">
+                <span class="button-icon" aria-hidden="true">↗</span>
+                Helista +372 507 4321
+              </a>
+              <a
+                class="button button-secondary"
+                href="mailto:taavi@nahasert.ee?subject=Nahasert%20%E2%80%93%20t%C3%B6%C3%B6%20p%C3%A4ring&amp;body=Tere%20Taavi%0A%0AAuto%20v%C3%B5i%20detail%3A%0AT%C3%B6%C3%B6%20kirjeldus%3A%0ASoovitud%20tulemus%3A%0ASoovitud%20aeg%3A%0A%0ALisan%20fotod%20kirjale."
+              >
+                Saada kirjeldus ja pildid
+              </a>
+            </div>
+
+            <ul class="hero-facts" aria-label="Oluline info">
+              <li>
+                <strong>34 aastat</strong>
+                <span>kogemust</span>
+              </li>
+              <li>
+                <strong>Laki 7b</strong>
+                <span>Tallinn</span>
+              </li>
+              <li>
+                <strong>Kokkuleppel</strong>
+                <span>külastamine</span>
+              </li>
+            </ul>
+          </div>
+
+          <aside class="craft-panel" aria-label="Taavi Pallase töölubadus">
+            <div class="craft-panel-top">
+              <span>Nahasert</span>
+              <span>Est. 2026</span>
+            </div>
+            <div class="craft-lines" aria-hidden="true">
+              <span class="craft-arc craft-arc-one"></span>
+              <span class="craft-arc craft-arc-two"></span>
+              <span class="craft-seam"></span>
+            </div>
+            <div class="craft-number" aria-hidden="true">34</div>
+            <blockquote>
+              “Tahan, et tulemus oleks korralik ja kliendil oleks seda hea vastu
+              võtta.”
+            </blockquote>
+            <p>Taavi Pallas</p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="trust-strip" aria-label="Töökoja võimalused">
+        <div class="shell trust-grid">
+          <p><strong>Üks meister</strong><span>algusest lõpuni</span></p>
+          <p><strong>Auto siseruumis</strong><span>kogu töö ajal</span></p>
+          <p><strong>Sõites või treileriga</strong><span>mõlemad sobivad</span></p>
+          <p><strong>Päris materjalid</strong><span>nahk ja kangad</span></p>
+        </div>
+      </section>
+
+      <section class="section services" id="teenused" aria-labelledby="services-title">
+        <div class="shell">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Tööd, mida teen</p>
+              <h2 id="services-title">Igal detailil on oma lahendus.</h2>
+            </div>
+            <p>
+              Mõni iste vajab väikest parandust. Mõni vana auto terviklikku
+              interjööri. Enne alustamist vaatame üle, mida tasub parandada,
+              taastada või uuesti teha.
+            </p>
+          </div>
+
+          <div class="service-grid">
+            <article class="service-card service-card-featured">
+              <div class="service-index" aria-hidden="true">01</div>
+              <h3>Autoistmete remont ja katmine</h3>
+              <p>
+                Kulunud iste, rebenenud õmblus, väsinud küljetugi või uus kate
+                kogu istmele. Materjal valitakse töö ja kasutuse järgi.
+              </p>
+              <a href="#kontakt">Küsi istme kohta <span aria-hidden="true">↗</span></a>
+            </article>
+
+            <article class="service-card service-card-featured">
+              <div class="service-index" aria-hidden="true">02</div>
+              <h3>Roolide katmine nahaga</h3>
+              <p>
+                Rool peab olema käes hea ja sobima auto ülejäänud interjööriga.
+                Katan roole naturaalse nahaga.
+              </p>
+              <a href="#kontakt">Küsi rooli kohta <span aria-hidden="true">↗</span></a>
+            </article>
+
+            <article class="service-card service-card-featured">
+              <div class="service-index" aria-hidden="true">03</div>
+              <h3>Autolagede taastamine</h3>
+              <p>
+                Lahti tulnud või väsinud laekangas eemaldatakse ning lagi
+                kaetakse sobiva uue materjaliga.
+              </p>
+              <a href="#kontakt">Küsi autolae kohta <span aria-hidden="true">↗</span></a>
+            </article>
+
+            <article class="service-card service-card-featured">
+              <div class="service-index" aria-hidden="true">04</div>
+              <h3>Vana- ja hobiautode interjöörid</h3>
+              <p>
+                Üksikust detailist kuni suurema sisutööni. Töö maht, materjal ja
+                etapid lepitakse enne alustamist kokku.
+              </p>
+              <a href="#kontakt">Räägi oma projektist <span aria-hidden="true">↗</span></a>
+            </article>
+          </div>
+
+          <div class="secondary-services" aria-label="Täiendavad teenused">
+            <article>
+              <p class="eyebrow">Samuti</p>
+              <h3>Mootorratta sadulad</h3>
+              <p>
+                Sadulate taastamine, katmine ja ümberehitus vastavalt ratta ning
+                kasutaja vajadusele.
+              </p>
+            </article>
+            <article>
+              <p class="eyebrow">Samuti</p>
+              <h3>Paadipadjad ja -polstrid</h3>
+              <p>
+                Paadipatjade ja polstrite valmistamine ning taastamine kasutusse
+                sobiva materjaliga.
+              </p>
+            </article>
+          </div>
+
+          <p class="service-boundary">
+            Keskendun auto-, mootorratta- ja paadipolstritele. Kodumööbli
+            katmist, autovaipade valmistamist ega teise tegija pooleli jäänud
+            tööde ülevõtmist ma ei paku.
+          </p>
+        </div>
+      </section>
+
+      <section class="section process" id="tooprotsess" aria-labelledby="process-title">
+        <div class="shell">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Kuidas töö algab</p>
+              <h2 id="process-title">Selge enne, kui töölaud täitub.</h2>
+            </div>
+            <p>
+              Pilt aitab anda esmase hinnangu. Lõplik töömaht selgub pärast
+              detaili või auto ülevaatamist.
+            </p>
+          </div>
+
+          <ol class="process-list">
+            <li>
+              <span class="process-number" aria-hidden="true">01</span>
+              <div>
+                <h3>Helista või saada pildid</h3>
+                <p>
+                  Kirjelda autot või detaili, praegust olukorda ja soovitud
+                  tulemust. E-kirja puhul helistan tagasi.
+                </p>
+              </div>
+            </li>
+            <li>
+              <span class="process-number" aria-hidden="true">02</span>
+              <div>
+                <h3>Vaatame töö üle</h3>
+                <p>
+                  Ütlen ausalt, kas detaili tasub parandada, taastada või teha
+                  uus lahendus. Suurema töö puhul vaatan auto kohapeal üle.
+                </p>
+              </div>
+            </li>
+            <li>
+              <span class="process-number" aria-hidden="true">03</span>
+              <div>
+                <h3>Lepime mahu ja materjali kokku</h3>
+                <p>
+                  Enne alustamist räägime läbi eeldatava ajakulu, materjalivaliku
+                  ja töö etapid. Lisatöö kooskõlastan enne tegemist.
+                </p>
+              </div>
+            </li>
+            <li>
+              <span class="process-number" aria-hidden="true">04</span>
+              <div>
+                <h3>Teen töö valmis</h3>
+                <p>
+                  Väiksemad, alla umbes 10 tunni tööd mahuvad võimalusel
+                  suuremate projektide vahele.
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="workshop-band" aria-labelledby="workshop-title">
+        <div class="shell workshop-grid">
+          <div>
+            <p class="eyebrow">Töökoda Tallinnas</p>
+            <h2 id="workshop-title">
+              Auto saab tuua kohale sõites või treileriga.
+            </h2>
+          </div>
+          <div class="workshop-details">
+            <p>
+              Töö ajal seisab auto siseruumis. Töökoda asub aadressil Laki 7b
+              ning külastamine toimub kokkuleppel.
+            </p>
+            <a
+              class="text-link-light"
+              href="https://www.google.com/maps/search/?api=1&amp;query=Laki+7b%2C+Tallinn"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Ava asukoht Google Mapsis <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section proof" id="tood" aria-labelledby="proof-title">
+        <div class="shell">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Tehtud tööde algus</p>
+              <h2 id="proof-title">Päris tööd. Päris lood.</h2>
+            </div>
+            <p>
+              Avaldan ainult kliendi loal päris töid, mitte illustratiivseid
+              stock-fotosid. Galerii kasvab koos uute töödega.
+            </p>
+          </div>
+
+          <div class="case-grid">
+            <article class="case-card">
+              <div class="case-visual case-visual-headliner" aria-hidden="true">
+                <span></span>
+              </div>
+              <p class="case-type">Auto interjöör</p>
+              <h3>Autolae katmine ja taastamine</h3>
+              <p>Üks töödest, mille korralik lõpptulemus muudab kogu salongi.</p>
+            </article>
+            <article class="case-card">
+              <div class="case-visual case-visual-seat" aria-hidden="true">
+                <span></span>
+              </div>
+              <p class="case-type">Klassikaline auto</p>
+              <h3>EMW istmete katmine kangaga</h3>
+              <p>
+                Lõige, materjal ja teostus peavad sobima konkreetse auto
+                iseloomuga.
+              </p>
+            </article>
+            <article class="case-card">
+              <div class="case-visual case-visual-moto" aria-hidden="true">
+                <span></span>
+              </div>
+              <p class="case-type">Mootorratas</p>
+              <h3>Sadula ümberehitus</h3>
+              <p>
+                Kuju ja kate lahendatakse koos, lähtudes rattast ning
+                kasutusest.
+              </p>
+            </article>
+          </div>
+
+          <p class="proof-note">
+            Päris enne- ja pärastpildid lisanduvad siia pärast kliendi nõusoleku
+            saamist.
+          </p>
+        </div>
+      </section>
+
+      <section class="section about" id="taavi" aria-labelledby="about-title">
+        <div class="shell about-grid">
+          <div class="portrait-placeholder" aria-label="Taavi Pallase portree lisandub">
+            <div class="monogram" aria-hidden="true">TP</div>
+            <p>Taavi foto töökojas lisandub</p>
+          </div>
+          <div class="about-copy">
+            <p class="eyebrow">Meistrist</p>
+            <h2 id="about-title">Olen Taavi Pallas.</h2>
+            <p class="about-lead">
+              Sadulsepatöö on olnud minu töö 34 aastat. Selle aja jooksul olen
+              teinud nii väikseid parandusi kui ka suuremaid interjööri
+              taastamisi.
+            </p>
+            <p>
+              Mulle ei meeldi teha tööd lihtsalt selleks, et asi korraks parem
+              välja näeks. Tahan, et tulemus oleks korralik ning et kliendil
+              oleks seda hea vastu võtta.
+            </p>
+            <p>
+              Iga auto, mootorratas ja paat on erinev. Seepärast küsin enne töö
+              alustamist üle, mida klient tegelikult soovib, ning ütlen ausalt,
+              kui mõni lahendus ei ole mõistlik või kestaks liiga lühikest aega.
+            </p>
+            <a class="text-link" href="#kontakt">
+              Räägi Taaviga oma tööst <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section pricing" id="hinnad" aria-labelledby="pricing-title">
+        <div class="shell pricing-grid">
+          <div>
+            <p class="eyebrow">Hinnastamine</p>
+            <h2 id="pricing-title">Töö hind on läbipaistev.</h2>
+          </div>
+          <div class="price-panel">
+            <p class="price-label">Töökoja tunnihind eraisikule</p>
+            <p class="price">
+              <strong>55,80 €</strong>
+              <span>/ tund</span>
+            </p>
+            <p class="price-tax">Hind sisaldab 24% käibemaksu.</p>
+            <p>
+              Materjalid lisanduvad vastavalt eelnevalt kooskõlastatud valikule
+              ja tegelikule kulule. Enne töö alustamist räägime läbi töö mahu,
+              materjali ja eeldatava ajakulu.
+            </p>
+            <p class="price-note">
+              Kui töö käigus selgub midagi, mida alguses ei olnud võimalik
+              näha, räägin sellest enne lisatöö tegemist.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section technical" aria-labelledby="technical-title">
+        <div class="shell technical-grid">
+          <div>
+            <p class="eyebrow">Tehnilised erisused</p>
+            <h2 id="technical-title">Istme sees on rohkem kui kate.</h2>
+          </div>
+          <div class="technical-items">
+            <article>
+              <h3>Istmesoojendus</h3>
+              <p>
+                Olemasolev istmesoojendus eemaldatakse vanalt kattelt ja
+                paigaldatakse uuele juhul, kui istme konstruktsioon ning tootja
+                tingimused seda võimaldavad.
+              </p>
+            </article>
+            <article>
+              <h3>Turvapadjasüsteem</h3>
+              <p>
+                Turvapadja diagnostikat ega veakoodide lugemist Nahasert ei tee.
+                Vajadusel soovitan, kelle poole selleks pöörduda.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section faq" aria-labelledby="faq-title">
+        <div class="shell faq-grid">
+          <div>
+            <p class="eyebrow">Korduma kippuvad küsimused</p>
+            <h2 id="faq-title">Enne, kui auto töökotta tuleb.</h2>
+          </div>
+          <div class="faq-list">
+            <details>
+              <summary>Kas töökoja juurde võib lihtsalt kohale tulla?</summary>
+              <p>
+                Töökoda asub aadressil Laki 7b, Tallinn. Külastamine toimub
+                kokkuleppel – helista või kirjuta enne.
+              </p>
+            </details>
+            <details>
+              <summary>Kas auto saab tuua treileriga?</summary>
+              <p>
+                Jah. Auto saab tuua nii sõites kui ka treileriga ning töö ajal
+                seisab see siseruumis.
+              </p>
+            </details>
+            <details>
+              <summary>Kas piltide põhjal saab hinna?</summary>
+              <p>
+                Pildid aitavad anda esmase hinnangu. Lõplik töömaht sõltub
+                detaili tegelikust seisust, materjalist ja soovitud tulemusest.
+              </p>
+            </details>
+            <details>
+              <summary>Kas võtad ette ka väikseid töid?</summary>
+              <p>
+                Jah. Väiksemad, alla umbes 10 tunni kestvad tööd saan võimaluse
+                korral võtta suuremate tööde vahele.
+              </p>
+            </details>
+            <details>
+              <summary>Milliseid materjale kasutad?</summary>
+              <p>
+                Kasutan naturaalnahka, kunstnahka ja erinevaid kangaid.
+                Materjal valitakse vastavalt tööle, kasutusele ning soovitud
+                tulemusele.
+              </p>
+            </details>
+            <details>
+              <summary>Kas katad ka kodumööblit?</summary>
+              <p>
+                Ei. Keskendun auto-, mootorratta- ja paadipolstritele.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="kontakt" aria-labelledby="contact-title">
+        <div class="shell contact-grid">
+          <div class="contact-heading">
+            <p class="eyebrow">Võta ühendust</p>
+            <h2 id="contact-title">Räägime töö läbi.</h2>
+            <p>
+              Helistades saab kiireima vastuse. Kui olukord vajab täpsustamist,
+              saada kirjeldus ja pildid – helistan tagasi.
+            </p>
+          </div>
+          <div class="contact-details">
+            <a class="contact-link contact-phone" href="tel:+3725074321">
+              <span>Telefon</span>
+              <strong>+372 507 4321</strong>
+              <i aria-hidden="true">↗</i>
+            </a>
+            <a
+              class="contact-link"
+              href="mailto:taavi@nahasert.ee?subject=Nahasert%20%E2%80%93%20t%C3%B6%C3%B6%20p%C3%A4ring&amp;body=Tere%20Taavi%0A%0AAuto%20v%C3%B5i%20detail%3A%0AT%C3%B6%C3%B6%20kirjeldus%3A%0ASoovitud%20tulemus%3A%0ASoovitud%20aeg%3A%0A%0ALisan%20fotod%20kirjale."
+            >
+              <span>E-post ja pildid</span>
+              <strong>taavi@nahasert.ee</strong>
+              <i aria-hidden="true">↗</i>
+            </a>
+            <address>
+              <span>Töökoda</span>
+              <strong>Laki 7b, Tallinn</strong>
+              <small>Külastamine kokkuleppel</small>
+            </address>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell footer-main">
+        <a class="brand brand-footer" href="/" aria-label="Nahasert – avaleht">
+          <span class="brand-mark" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+          <span class="brand-copy">
+            <strong>Nahasert</strong>
+            <small>Taavi Pallas · auto sadulsepp</small>
+          </span>
+        </a>
+        <div class="footer-contact">
+          <a href="tel:+3725074321">+372 507 4321</a>
+          <a href="mailto:taavi@nahasert.ee">taavi@nahasert.ee</a>
+          <span>Laki 7b, Tallinn</span>
+        </div>
+      </div>
+      <div class="shell footer-legal">
+        <p>
+          © <span data-year>2026</span> Nahasert OÜ · registrikood 17536845 ·
+          KMKR EE102999624
+        </p>
+        <a href="/tingimused.html">Privaatsus ja pretensioonid</a>
+      </div>
+    </footer>
+
+    <div class="mobile-actions" aria-label="Kiirkontakt" data-mobile-actions>
+      <a href="tel:+3725074321">
+        <span aria-hidden="true">↗</span>
+        Helista
+      </a>
+      <a
+        href="mailto:taavi@nahasert.ee?subject=Nahasert%20%E2%80%93%20t%C3%B6%C3%B6%20p%C3%A4ring"
+      >
+        Saada pildid
+      </a>
+    </div>
+
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>
-
